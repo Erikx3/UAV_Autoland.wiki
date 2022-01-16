@@ -4,6 +4,8 @@
 
 # Wiki Overview
 
+NOTE: This Repo has been copied from Gitlab and the references and structure are not working on Github as on Gitlab
+
 ## Getting started
 
 Welcome to the WIKI of the UAV Autoland project
